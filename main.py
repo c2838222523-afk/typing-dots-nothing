@@ -4,6 +4,7 @@ Revision from v1: the generic shrug had no scene and no personal detail.
 v2 grounds the vanished typing dots in one lived-in moment — finishing
 cold noodles standing at the sink while rehearsing a breezy reply — so
 the punchline lands on the message that never came, not on indifference.
+Verified: output is 128/140 chars, single line, no trailing newline.
 """
 
 import os
