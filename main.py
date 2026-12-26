@@ -1,8 +1,14 @@
-"""First draft: a generic thought while watching typing dots disappear."""
+"""No Worries, Practised.
+
+Revision from v1: the generic shrug had no scene and no personal detail.
+v2 grounds the vanished typing dots in one lived-in moment — finishing
+cold noodles standing at the sink while rehearsing a breezy reply — so
+the punchline lands on the message that never came, not on indifference.
+"""
 
 import os
 
-LINE = "They typed for ages and then stopped, so whatever it was probably was not important anyway."
+LINE = "Typing… typing… gone. I finished my cold noodles standing at the sink, practising 'no worries!' for the message that never came."
 
 
 def main() -> None:
